@@ -41,3 +41,5 @@ A conversational AI web application built with **Streamlit**, **LangChain**, and
 the application handles these main functional areas (which correspond to UI setup, state management, and model calls in a Streamlit + LangChain + Groq app):
 
 >Chat UI & Input Rendering: Setting up the centered chat interface using Streamlit features mentioned in the README (st.chat_message and st.chat_input).
+
+>Session History / State Management: Maintaining conversation context across messages using st.session_state.
