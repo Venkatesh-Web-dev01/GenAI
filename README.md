@@ -35,3 +35,5 @@ A conversational AI web application built with **Streamlit**, **LangChain**, and
    ```bash
    git clone [https://github.com/Venkatesh-Web-dev01/GenAI.git](https://github.com/Venkatesh-Web-dev01/GenAI.git)
    cd GenAI
+   
+the application handles these main functional areas (which correspond to UI setup, state management, and model calls in a Streamlit + LangChain + Groq app):
