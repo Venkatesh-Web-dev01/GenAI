@@ -37,4 +37,5 @@ A conversational AI web application built with **Streamlit**, **LangChain**, and
    cd GenAI
    
    file list shown for GenAI,
+   the actual code inside chatbot.py isn't displayed on this screen—only a high-level summary of what chatbot.py does.
 the application handles these main functional areas (which correspond to UI setup, state management, and model calls in a Streamlit + LangChain + Groq app):
