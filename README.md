@@ -55,3 +55,5 @@ How Python is used in the project:
 
 >LLM & Inference Integration: Uses LangChain (langchain-groq) with the openai/gpt-oss-120b model (temperature=0.0) via Groq.
 
+>Project Files: The README.md lists chatbot.py (main Streamlit app) and requirements.txt (Python dependencies).
+
