@@ -48,3 +48,7 @@ the application handles these main functional areas (which correspond to UI setu
 
    the GenAI repository, the project uses Python (version 3.8+).
 How Python is used in the project:
+
+>Web UI & Chat Interface: Built with Streamlit (st.chat_message and st.chat_input).
+
+>
