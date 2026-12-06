@@ -51,4 +51,6 @@ How Python is used in the project:
 
 >Web UI & Chat Interface: Built with Streamlit (st.chat_message and st.chat_input).
 
+>Session State Management: Uses st.session_state to retain conversation context across turns.
+
 >
