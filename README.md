@@ -45,3 +45,5 @@ the application handles these main functional areas (which correspond to UI setu
 >Session History / State Management: Maintaining conversation context across messages using st.session_state.
 
 >Session History / State Management: Maintaining conversation context across messages using st.session_state.
+
+the GenAI repository, the project uses Python (version 3.8+).
