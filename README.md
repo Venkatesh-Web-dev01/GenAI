@@ -59,3 +59,6 @@ How Python is used in the project:
 
 >Project Files: The README.md lists chatbot.py (main Streamlit app) and requirements.txt (Python dependencies).
 
+
+ADVANTAGES:
+Interactive Web Interface: Uses Streamlit (st.chat_message and st.chat_input) to provide a clean, centered chat UI without needing to build a custom frontend.
