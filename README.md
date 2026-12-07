@@ -68,3 +68,5 @@ Interactive Web Interface: Uses Streamlit (st.chat_message and st.chat_input) to
 Conversation Context / Memory: Tracks chat history across turns using st.session_state so follow-up messages keep context.
 
 Low-Latency, Consistent Responses: Integrates langchain-groq with openai/gpt-oss-120b at temperature=0.0 for fast inference and deterministic, consistent answers.
+
+Lightweight & Easy to Set Up: Keeps the project structure simple (chatbot.py and requirements.txt), requires Python 3.8+, and only needs a Groq API Key to get started.
