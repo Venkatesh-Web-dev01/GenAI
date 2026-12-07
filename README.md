@@ -61,4 +61,8 @@ How Python is used in the project:
 
 
 ADVANTAGES:
+
+
 Interactive Web Interface: Uses Streamlit (st.chat_message and st.chat_input) to provide a clean, centered chat UI without needing to build a custom frontend.
+
+Conversation Context / Memory: Tracks chat history across turns using st.session_state so follow-up messages keep context.
