@@ -66,3 +66,5 @@ ADVANTAGES:
 Interactive Web Interface: Uses Streamlit (st.chat_message and st.chat_input) to provide a clean, centered chat UI without needing to build a custom frontend.
 
 Conversation Context / Memory: Tracks chat history across turns using st.session_state so follow-up messages keep context.
+
+Low-Latency, Consistent Responses: Integrates langchain-groq with openai/gpt-oss-120b at temperature=0.0 for fast inference and deterministic, consistent answers.
